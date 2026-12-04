@@ -1,0 +1,63 @@
+@charset "UTF-8";
+
+@import url('https://fonts.googleapis.com/css2?family=Passion+One:wght@400;700;900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Sriracha&display=swap');
+
+
+:root {
+    --fonte1: 'Passion One', cursive;
+    --fonte2: 'Sriracha', cursive;
+    --fonte3: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+/* Configurações de fundo e padronização do 'header' */
+header {
+    background-color: black;
+    width: 100%;
+    height: 300px;
+    text-align: center;
+}
+
+/* Configurações do 'h1' do header */
+header > h1 {
+    font: 140px var(--fonte1);
+    color: white;
+    padding-top: 30px;
+}
+
+/* Configurações do 'a' do header */
+header > a {
+    color: white;
+    font: 25px var(--fonte3);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+    color: rgb(158, 157, 157);
+
+}
+
+section > p {
+    padding: 40px 0px 30px 25px; 
+    font: 58px var(--fonte2);
+    line-height: 110px; 
+}
+
+#img1 {
+    background-image: url(imagens/background001.jpg) ;
+}
+
+.imagem {
+    background-size: cover;
+    height: 900px;
+    width: 100%;
+    color: white;
+    background-color: black;
+}
